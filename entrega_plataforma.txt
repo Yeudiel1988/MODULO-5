@@ -1,0 +1,13 @@
+Entrega del Módulo 5 - Biblioteca personal con KeyDB
+
+Este proyecto corresponde a la adaptación de la aplicación de biblioteca personal para trabajar con KeyDB como sistema de almacenamiento en memoria, utilizando la biblioteca redis-py.
+
+El repositorio incluye:
+- aplicación en Python de línea de comandos
+- conexión a KeyDB mediante variables de entorno
+- almacenamiento de libros como objetos JSON serializados
+- operaciones CRUD completas
+- archivo README con instrucciones de instalación, configuración y ejecución
+
+Enlace del repositorio GitHub:
+[PEGAR AQUI EL ENLACE DEL REPOSITORIO]
